@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Ejemplo de HTML Semántico</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.6; 
+             
+        }
+
+        header {
+            background-color: #4CAF50;
+            background-image: linear-gradient(45deg, green, gold);
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+
+        nav {
+            background-color: #333;
+            color: white;
+            padding: 15px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            margin: 0 15px;
+            text-decoration: none;
+        }
+
+        nav a:hover{
+            color: orange;
+            font-weight: bold;
+        }
+
+        main {
+            display: flex;
+            padding: 20px;
+            background-color: white;
+            
+        }
+
+        section {
+            flex: 3;
+            background-color: #f4f4f4;
+            padding: 20px;
+            margin-right: 20px;
+        }
+
+        article {
+            background-color: #ddd;
+            padding: 15px;
+            margin-bottom: 15px;
+            overflow: hidden;
+        }
+
+        article > p{
+            margin-bottom: 1em;
+        }
+
+        aside {
+            flex: 1;
+            background-color: #f9c74f;
+            padding: 1em;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 20px;
+        }
+
+        footer {
+            background-color: #222;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 20px;
+        }
+
+        img {
+            width: 100%;
+            border-radius: 20px;
+        }
+
+        article > a{
+            float: right;
+        }
+
+        article > a:hover{
+            color: red;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>Asociación de excursionistas 'Alto Pirineo'</h1>
+        <p>Bienvenidos a nuestro portal web</p>
+    </header>
+
+    <nav>
+        <a href="#">Inicio</a>
+        <a href="#">Sobre Nosotros</a>
+        <a href="#">Fauna</a>
+        <a href="#">Contacto</a>
+    </nav>
+
+    <main>
+        <section>
+            <h2>Rutas recomendadas</h2>
+
+            <article>
+                <h3>Parque de Ordesa</h3>
+
+                <p>Ordesa os sorprenderá con múltiples rutas para realizar. Imprescindible subir al parque con un
+                    autobús/lanzadera (6€ aproximadamente) que os deja en la pradera de Ordesa.</p>
+
+                <a href="https://www.parquenacionalordesa.com/">Web Parque de Ordesa</a>
+            </article>
+
+            <article>
+                <h3>Benasque - Forau de Aigualluts</h3>
+                <p>Podeis disfrutar de varios puntos donde encontrar cascadas de agua helada a las faldas del Aneto, el
+                    que es considerado el pico más alto de los pirineos aragoneses.</p>
+                <a href="https://www.benasque.com/es/todo-valle-de-benasque/parque-natural-posets-maladeta">Web Posets-Maladeta</a>
+            </article>
+        </section>
+
+        <aside>
+            <img src=https://cdn.pixabay.com/photo/2020/03/12/15/05/landscape-4925317_960_720.jpg
+                alt="Panorámica de los pirineos">
+        </aside>
+    </main>
+
+    <footer>
+        <p>Asociación de excursionistas "Alto Pirineo" - © 2025</p>
+    </footer>
+
+</body>
+
+</html>
